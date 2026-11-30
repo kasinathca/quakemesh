@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuakeMesh Operations</title>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header><div><h1>QuakeMesh</h1><p>Cloud corroboration console</p></div><span id="mode" class="pill">connecting</span></header>
+<main>
+  <section class="metrics">
+    <article><span>API</span><strong id="apiState">—</strong></article>
+    <article><span>Events</span><strong id="eventCount">0</strong></article>
+    <article><span>Confirmed</span><strong id="confirmedCount">0</strong></article>
+    <article><span>Alerts</span><strong id="alertCount">0</strong></article>
+  </section>
+  <section class="grid">
+    <article class="panel map-panel"><div class="panel-title"><h2>Detection Footprint / Warning Frontier</h2><span>OpenStreetMap</span></div><div id="map"><div class="map-fallback">Map loads when Leaflet/OSM are reachable. Event data remains available below.</div></div></article>
+    <article class="panel"><div class="panel-title"><h2>Latest Event</h2></div><div id="latest" class="empty">No event yet.</div></article>
+  </section>
+  <section class="panel"><div class="panel-title"><h2>Event History</h2><span id="lastRefresh">—</span></div><div class="table-wrap"><table><thead><tr><th>Event</th><th>Status</th><th>Devices</th><th>Cells</th><th>Version</th><th>Updated</th></tr></thead><tbody id="eventsBody"></tbody></table></div></section>
+  <section class="panel"><div class="panel-title"><h2>Alert Deliveries</h2></div><div class="table-wrap"><table><thead><tr><th>Device</th><th>Event</th><th>Version</th><th>Status</th><th>Time</th></tr></thead><tbody id="alertsBody"></tbody></table></div></section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
